@@ -85,6 +85,8 @@ def compare_stocks(stock1: str, stock2: str) -> str:
     except Exception as e:
         return f"Error retrieve stock price {str(e)}"
     
+    print ("hello")
+    
     
 if __name__ == "__main__":
     mcp.run()
